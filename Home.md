@@ -1,0 +1,1 @@
+Welcome to the ckeditor-for-vaadin7 wiki!  As this project was ported from Google Code, [our wikis are currently accessible only from the wiki folder](https://github.com/OpenESignForms/ckeditor-for-vaadin7/tree/master/wiki) of the project.
